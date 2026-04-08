@@ -1,5 +1,5 @@
 import { configureStore } from "@reduxjs/toolkit";
-import { userSlice } from "./feature/userslice";
+import { userSlice } from "./feature/userSlice";
 
 export const store = configureStore({
   reducer: { user: userSlice.reducer },
